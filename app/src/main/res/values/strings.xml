@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dawn Songs</string>
+    <string name="notif_channel_name">Descargas de audio</string>
+    <string name="notif_channel_desc">Progreso de descargas de música con yt-dlp</string>
+</resources>

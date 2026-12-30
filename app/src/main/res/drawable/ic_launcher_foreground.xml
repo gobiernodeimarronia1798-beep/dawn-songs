@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Anillo azul -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z"
+        android:strokeWidth="6"
+        android:strokeColor="#2D8CFF" />
+    <!-- Nota musical / flecha verde -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M58,34 L58,59.5 C56.2,58.5 54,58 51.6,58 C45.7,58 41,62.3 41,67.5 C41,72.7 45.7,77 51.6,77 C57.5,77 62.2,72.7 62.2,67.5 L62.2,44 L72,46.5 L72,38 L58,34 Z" />
+    <!-- Pequeña flecha de descarga en azul claro -->
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M43,34 L48,34 L48,46 L52,46 L45.5,53 L39,46 L43,46 Z" />
+</vector>
